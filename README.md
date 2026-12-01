@@ -1,108 +1,175 @@
-# Sushant Yadav — Personal Portfolio
+# SUSHANT YADAV
 
-\<p align="center">   \<strong>Technology · Innovation · Research · Leadership\</strong> \</p>
+### TECHNOLOGY · INNOVATION · RESEARCH · LEADERSHIP
 
-\<p align="center">   A premium personal portfolio showcasing my journey, work, achievements, and contributions in technology and innovation. \</p>
+<p align="center">
+  <strong>Building Ideas. Creating Impact. Engineering the Future.</strong>
+</p>
+
+<p align="center">
+  A personal portfolio documenting my journey in computer science, innovation, research, technical projects, and leadership.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ysushant840">
+    <img src="https://img.shields.io/badge/GitHub-ysushant840-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sushant-ydv2302/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <img src="https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript" alt="TypeScript"/>
+</p>
 
 ---
 
-## About
+## 01 — About Me
 
-Welcome to my personal portfolio repository.
+I am **Sushant Yadav**, a Computer Science Engineering student driven by a passion for technology, problem-solving, and meaningful innovation.
 
-I am **Sushant Yadav**, a Computer Science Engineering student passionate about technology, innovation, research, and building solutions that address real-world challenges.
+My journey brings together software development, IoT-based innovation, research, student leadership, and participation in technical initiatives.
 
-This portfolio brings together my academic journey, technical projects, research publications, achievements, leadership experiences, and professional activities in one place.
+I believe technology becomes truly valuable when it moves beyond ideas and creates practical solutions for real-world challenges.
 
-## Portfolio Highlights
+This portfolio is a curated record of my journey, work, experiences, and milestones.
 
-- **About Me** — My background, journey, interests, and technical direction.
-- **Projects & Innovation** — Technical projects, prototypes, and development work.
-- **Research & Publications** — Research contributions and IEEE-published work.
-- **Achievements & Awards** — Competitions, recognitions, and documented accomplishments.
-- **Leadership** — Student leadership and IEEE activities.
-- **Media & Press** — Newspaper coverage and published book features.
-- **Gallery** — Selected moments from events, competitions, and professional activities.
-- **Contact** — Ways to connect and collaborate.
+## 02 — Explore My Portfolio
 
-## Featured Work
+| Section | Overview |
+|---|---|
+| **About** | My journey, background, interests, and vision |
+| **Projects** | Technical projects, prototypes, and innovations |
+| **Research & Publications** | Research contributions and IEEE publication |
+| **Achievements** | Awards, recognitions, and competition milestones |
+| **Leadership** | IEEE activities and student leadership |
+| **Media & Press** | Newspaper features and published book coverage |
+| **Gallery** | Selected moments from events and professional experiences |
+| **Contact** | Connect, collaborate, and get in touch |
+
+## 03 — Featured Projects
 
 ### IoT-Based Smart Stretcher Monitoring System
 
-An IoT-based healthcare innovation project focused on real-time stretcher location tracking and occupancy monitoring to support hospital emergency response.
+An IoT-enabled healthcare innovation designed to support hospital emergency response through real-time stretcher location tracking and occupancy monitoring.
 
-### IEEE Research Publication
+**Technology:** ESP8266 · GPS · IR Sensor · IoT
+
+### SenseBin — Smart Waste Management System
+
+An IoT-based concept focused on smarter waste monitoring and efficient waste management.
+
+### ArmBot Pro — Smart Robotic Vehicle
+
+A prototype exploring embedded systems, robotics, and sensor-based control.
+
+## 04 — Research & Publications
+
+### IEEE Xplore Publication
 
 **Real-Time Stretcher Location and Occupancy Monitoring System for Hospital Emergency Response**
 
-- Conference: ICACT 2026
-- Publisher: IEEE
-- DOI: [10.1109/ICACT70625.2026.11748666](https://doi.org/10.1109/ICACT70625.2026.11748666)
-- [View on IEEE Xplore](https://ieeexplore.ieee.org/document/11748666)
+- **Publisher:** IEEE
+- **Conference:** ICACT 2026
+- **Authors:** Sushant Yadav and Abhishek Kumar Singh
+- **DOI:** [10.1109/ICACT70625.2026.11748666](https://doi.org/10.1109/ICACT70625.2026.11748666)
 
-## Tech Stack
+<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11748666">
+    <img src="https://img.shields.io/badge/READ%20PAPER-IEEE%20XPLORE-00629B?style=for-the-badge&logo=ieee" alt="Read on IEEE Xplore"/>
+  </a>
+</p>
+
+## 05 — Leadership & Recognition
+
+- IEEE Student Branch Chairperson.
+- Student leadership and technical community initiatives.
+- Participation in innovation competitions and technical showcases.
+- Research, project development, and event organization.
+- Media recognition and a featured six-page chapter in *Sapnon Se Shikhar Tak*.
+
+This section highlights selected milestones; individual achievements and supporting details are documented in the portfolio.
+
+## 06 — Technology Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,html,css,js,cpp,python,git,github,vscode" alt="Technology stack"/>
+</p>
+
+**Core development stack**
 
 - Next.js
 - React
 - TypeScript
 - Tailwind CSS
-- HTML
-- CSS
 - JavaScript
+- HTML & CSS
 
-## Design Philosophy
+## 07 — Design & Experience
 
-The portfolio follows a minimal, premium editorial design approach with:
+The portfolio follows a premium editorial design direction:
 
-- Dark visual theme
-- Red accent color
-- Bold typography
-- Responsive layouts
-- Dedicated pages for different aspects of my journey
-- Clear presentation of projects and documented achievements
+- Minimal dark interface with red accents.
+- Bold typography and structured layouts.
+- Dedicated pages for projects, research, achievements, and experiences.
+- Original photographs and documented work.
+- Responsive presentation across screen sizes.
 
-## Run Locally
+## 08 — Run Locally
 
-Clone the repository:
+Want to explore or run this project locally?
+
+**1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/sushant-yadav-portfolio-2026.git
+git clone https://github.com/ysushant840/sushant-yadav-portfolio-2026.git
 ```
 
-Navigate to the project directory:
+**2. Enter the project directory**
 
 ```bash
 cd sushant-yadav-portfolio-2026
 ```
 
-Install dependencies:
+**3. Install dependencies**
 
 ```bash
 npm install
 ```
 
-Start the development server:
+**4. Start the development server**
 
 ```bash
 npm run dev
 ```
 
-Open:
+**5. Open in your browser**
 
 ```text
 http://localhost:3000
 ```
 
-## Project Status
+## 09 — Project Status
 
-Currently under development. New projects, research contributions, achievements, and portfolio improvements will be added as they are completed and verified.
+**Currently in Development**
 
-## Connect
+The portfolio is being continuously refined. New work, verified achievements, research contributions, and professional experiences will be added as the journey progresses.
 
-- **LinkedIn:** [https://www.linkedin.com/in/sushant-ydv2302/](https://www.linkedin.com/in/sushant-ydv2302/)
-- **GitHub:** [https://github.com/ysushant840](https://github.com/ysushant840)
-- **Portfolio:** Coming soon
+## 10 — Let's Connect
+
+I'm always interested in meaningful conversations, innovative ideas, technology, and opportunities to collaborate.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sushant-ydv2302/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/ysushant840">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
-\<p align="center">   Designed and developed with purpose by \<strong>Sushant Yadav\</strong>. \</p>
+<p align="center">
+  <strong>SUSHANT YADAV</strong><br/>
+  <sub>Designed with purpose. Built with passion.</sub>
+</p>

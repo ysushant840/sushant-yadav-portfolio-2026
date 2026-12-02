@@ -6,10 +6,7 @@ const photos = [
   { src: "/images/science-club-judging/02-judging-recognition-presentation.jpeg", title: "Recognition Presentation" },
   { src: "/images/science-club-judging/03-district-science-club-award-plaque.jpeg", title: "District Science Club Plaque" },
   { src: "/images/science-club-judging/04-science-model-competition-audience.jpeg", title: "Competition and Participants" },
-  { src: "/images/science-club-judging/05-hindustan-newspaper-coverage.jpeg", title: "Newspaper Coverage 01" },
-  { src: "/images/science-club-judging/06-dainik-jagran-newspaper-coverage.jpeg", title: "Newspaper Coverage 02" },
-  { src: "/images/science-club-judging/07-jagran-epaper-coverage.jpeg", title: "Newspaper E-paper Coverage" },
-  { src: "/images/science-club-judging/08-newspaper-event-report.jpeg", title: "Newspaper Event Report" }];
+];
 
 export default function DetailPage() {
   return (
@@ -41,6 +38,12 @@ export default function DetailPage() {
                 <figcaption className="border-t border-white/10 px-4 py-4 text-[10px] font-bold tracking-wider text-white/65">{photo.title.toUpperCase()}</figcaption>
               </figure>
             ))}
+          </div>
+          <div className="mt-10">
+            <Link href="/media#press-archive" className="inline-flex items-center justify-center border border-[#ed3038] bg-[#ed3038] px-7 py-4 text-[11px] font-bold tracking-[1.5px] text-white">
+              VIEW NEWSPAPER COVERAGE ↗
+            </Link>
+            <p className="mt-3 text-xs text-white/45">View all four newspaper clippings in the Media press archive.</p>
           </div>
         </div>
       </section>

@@ -1,6 +1,8 @@
 const navItems = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
+  { label: "Education", href: "/education" },
+  { label: "Skills", href: "/skills" },
   { label: "Projects", href: "/projects" },
   { label: "Research", href: "/research" },
   { label: "Achievements", href: "/achievements" },
@@ -12,34 +14,160 @@ const navItems = [
 
 const pressItems = [
   {
-    name: "Hindustan",
-    type: "NEWSPAPER FEATURE",
-    date: "26 NOVEMBER 2026",
+    name: "Newspaper Feature 01",
+    type: "NCSC & SCIENCE CONGRESS",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-01.jpeg",
+    description: "Coverage related to the District-Level National Children's Science Congress.",
+  },
+  {
+    name: "Newspaper Feature 02",
+    type: "NCSC & SCIENCE CONGRESS",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-02.jpeg",
+    description: "Newspaper coverage of young science projects and student selections.",
+  },
+  {
+    name: "Newspaper Feature 03",
+    type: "NCSC & SCIENCE CONGRESS",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-03.jpeg",
+    description: "Published coverage related to the science congress.",
+  },
+  {
+    name: "Newspaper Feature 04",
+    type: "NCSC & SCIENCE CONGRESS",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-04.jpeg",
+    description: "Additional newspaper coverage of the science congress.",
+  },
+  {
+    name: "National Showcase Feature",
+    type: "NATIONAL SHOWCASE & INNOVATION",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-05.jpeg",
+    description: "Newspaper coverage connected with the National Showcase achievement.",
+  },
+  {
+    name: "Newspaper Feature 06",
+    type: "NCSC & SCIENCE CONGRESS",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-06.jpeg",
+    description: "Additional coverage related to the science congress.",
+  },
+  {
+    name: "Newspaper Feature 07",
+    type: "NATIONAL PARTICIPATION",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-07.jpeg",
+    description: "Newspaper coverage of student participation and achievement at a national level.",
+  },
+  {
+    name: "Newspaper Feature 08",
+    type: "SCIENCE EDUCATION & INNOVATION",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-08.jpeg",
+    description: "Coverage of science learning and innovation activities.",
+  },
+  {
+    name: "IISF Feature",
+    type: "IISF — INDIA INTERNATIONAL SCIENCE FESTIVAL",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-09.jpeg",
+    description: "Newspaper coverage related to selection for the India International Science Festival.",
+  },
+  {
+    name: "Newspaper Feature 10",
+    type: "SCIENCE EDUCATION & INNOVATION",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-10.jpeg",
+    description: "Coverage of science education and student innovation.",
+  },
+  {
+    name: "Newspaper Feature 11",
+    type: "OTHER NEWSPAPER FEATURES",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-11.jpeg",
+    description: "Original newspaper coverage from my academic, innovation and professional journey.",
+  },
+  {
+    name: "Newspaper Feature 12",
+    type: "OTHER NEWSPAPER FEATURES",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-12.jpeg",
+    description: "Original newspaper coverage from my academic, innovation and professional journey.",
+  },
+  {
+    name: "Newspaper Feature 13",
+    type: "OTHER NEWSPAPER FEATURES",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-13.jpeg",
+    description: "Original newspaper coverage from my academic, innovation and professional journey.",
+  },
+  {
+    name: "Newspaper Feature 14",
+    type: "OTHER NEWSPAPER FEATURES",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-14.jpeg",
+    description: "Original newspaper coverage from my academic, innovation and professional journey.",
+  },
+  {
+    name: "Newspaper Feature 15",
+    type: "OTHER NEWSPAPER FEATURES",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-15.jpeg",
+    description: "Original newspaper coverage from my academic, innovation and professional journey.",
+  },
+  {
+    name: "Newspaper Feature 16",
+    type: "OTHER NEWSPAPER FEATURES",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-16.jpeg",
+    description: "Original newspaper coverage from my academic, innovation and professional journey.",
+  },
+  {
+    name: "Newspaper Feature 17",
+    type: "OTHER NEWSPAPER FEATURES",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-17.jpeg",
+    description: "Original newspaper coverage from my academic, innovation and professional journey.",
+  },
+  {
+    name: "Newspaper Feature 18",
+    type: "OTHER NEWSPAPER FEATURES",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
+    image: "/images/press/newspaper-18.jpeg",
+    description: "Original newspaper coverage from my academic, innovation and professional journey.",
+  },
+
+
+  {
+    name: "Science Model Judging — Hindustan",
+    type: "DISTRICT SCIENCE MODEL COMPETITION · JUDGING",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
     image: "/images/science-club-judging/05-hindustan-newspaper-coverage.jpeg",
-    description: "Coverage of the district-level science model competition and judging programme at Vikas Bhawan, Sant Kabir Nagar.",
-    featured: true,
+    description: "Newspaper coverage of the District-Level Science Model Competition.",
   },
   {
-    name: "Dainik Jagran",
-    type: "NEWSPAPER FEATURE",
-    date: "26 NOVEMBER 2026",
+    name: "Science Model Judging — Dainik Jagran",
+    type: "DISTRICT SCIENCE MODEL COMPETITION · JUDGING",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
     image: "/images/science-club-judging/06-dainik-jagran-newspaper-coverage.jpeg",
-    description: "A published report documenting the science model competition and the people contributing to science awareness.",
-    featured: true,
+    description: "Newspaper coverage of the District-Level Science Model Competition.",
   },
   {
-    name: "Jagran ePaper",
-    type: "DIGITAL NEWSPAPER",
-    date: "NOVEMBER 2026",
+    name: "Science Model Judging — Jagran E-paper",
+    type: "DISTRICT SCIENCE MODEL COMPETITION · JUDGING",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
     image: "/images/science-club-judging/07-jagran-epaper-coverage.jpeg",
-    description: "Digital edition coverage of the district-level science programme.",
+    description: "Newspaper coverage of the District-Level Science Model Competition.",
   },
   {
-    name: "Event Report",
-    type: "PRINT MEDIA",
-    date: "NOVEMBER 2026",
+    name: "Science Model Judging — Newspaper Event Report",
+    type: "DISTRICT SCIENCE MODEL COMPETITION · JUDGING",
+    date: "ORIGINAL NEWSPAPER CLIPPING",
     image: "/images/science-club-judging/08-newspaper-event-report.jpeg",
-    description: "Additional newspaper coverage related to the science model competition.",
+    description: "Newspaper coverage of the District-Level Science Model Competition.",
   },
 ];
 
@@ -73,30 +201,6 @@ export default function MediaPage() {
         </div>
       </section>
 
-      <section className="mv-archive">
-        <div className="mv-section-heading">
-          <div><p className="mv-eyebrow"><i /> THE PRESS ARCHIVE</p><h2>Stories in <em>print.</em></h2></div>
-          <p className="mv-section-intro">Selected newspaper coverage of the District-Level Science Model Competition and Science Popularization Programme held at Vikas Bhawan, Sant Kabir Nagar, on 26 November 2026.</p>
-        </div>
-
-        <div className="mv-feature-grid">
-          {pressItems.map((item, index) => (
-            <a className={`mv-clipping ${item.featured ? "mv-clipping-featured" : ""}`} href={item.image} target="_blank" rel="noreferrer" key={item.image}>
-              <div className="mv-paper-frame">
-                <img src={item.image} alt={`${item.name} original newspaper clipping`} loading="lazy" />
-                <span className="mv-view">OPEN ORIGINAL ↗</span>
-              </div>
-              <div className="mv-paper-info">
-                <div className="mv-paper-meta"><span>{item.type}</span><span>{item.date}</span></div>
-                <div className="mv-paper-title-row"><h3>{item.name}</h3><span className="mv-paper-number">0{index + 1}</span></div>
-                <p>{item.description}</p>
-              </div>
-            </a>
-          ))}
-        </div>
-        <p className="mv-archive-note">ORIGINAL CLIPPINGS · SELECT AN IMAGE TO VIEW IT IN FULL SIZE</p>
-      </section>
-
       <section className="mv-book">
         <div className="mv-book-visual">
           <a href="/books/sapnon-se-shikhar-tak.pdf" target="_blank" rel="noreferrer" aria-label="Read Sapnon Se Shikhar Tak book PDF">
@@ -127,6 +231,53 @@ export default function MediaPage() {
           </a>
           <p style={{ marginTop: "14px", fontSize: "11px", opacity: .65 }}>Opens the original 14-page book document in a new tab.</p>
         </div>
+      </section>
+
+      <section className="mv-archive" id="press-archive">
+        <div className="mv-section-heading">
+          <div><p className="mv-eyebrow"><i /> THE PRESS ARCHIVE</p><h2>Stories in <em>print.</em></h2></div>
+          <p className="mv-section-intro">A collection of original newspaper features documenting milestones across science, innovation, national-level participation, achievements and my journey.</p>
+        </div>
+
+        <div className="mv-feature-grid">
+          {pressItems.map((item, index) => (
+            <a className="mv-clipping" href={item.image} target="_blank" rel="noreferrer" key={item.image}>
+              <div className="mv-paper-frame">
+                <img src={item.image} alt={`${item.name} original newspaper clipping`} loading="lazy" />
+                <span className="mv-view">OPEN ORIGINAL ↗</span>
+              </div>
+              <div className="mv-paper-info">
+                <div className="mv-paper-meta"><span>{item.type}</span><span>{item.date}</span></div>
+                <div className="mv-paper-title-row"><h3>{item.name}</h3><span className="mv-paper-number">{String(index + 1).padStart(2, "0")}</span></div>
+                <p>{item.description}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+        <a
+          href="https://share.google/oUJ421t8mSzE00QBA"
+          target="_blank"
+          rel="noreferrer"
+          className="mt-10 block border border-white/15 bg-[#111] p-7 transition hover:border-[#ed3038] sm:p-9"
+        >
+          <img
+            src="/images/press/iisf-guwahati-newspaper.jpeg"
+            alt="Original newspaper clipping about BBDNIIT student being awarded at India International Science Festival 2024 in Guwahati"
+            style={{ width: "100%", maxHeight: "560px", objectFit: "contain", objectPosition: "left center", display: "block", marginBottom: "28px", background: "#080808" }}
+          />
+          <p className="mv-eyebrow"><i /> ONLINE NEWSPAPER FEATURE</p>
+          <h3 className="mt-4 max-w-4xl text-2xl font-bold leading-relaxed text-white sm:text-3xl">
+            लखनऊ BBDNIIT का छात्र गुवाहाटी में पुरस्कृत
+          </h3>
+          <p className="mt-3 max-w-3xl text-sm leading-7 text-white/60">
+            500 में 176 आइडिया प्रेजेंटेशन के लिए चयनित किए गए — India International Science Festival 2024.
+          </p>
+          <span className="mt-6 inline-flex bg-[#ed3038] px-6 py-4 text-[11px] font-bold tracking-widest text-white">
+            READ FULL NEWSPAPER ARTICLE ↗
+          </span>
+        </a>
+
+        <p className="mv-archive-note">ORIGINAL CLIPPINGS · SELECT AN IMAGE TO VIEW IT IN FULL SIZE</p>
       </section>
 
       <section className="mv-ending">

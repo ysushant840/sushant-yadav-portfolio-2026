@@ -1,6 +1,20 @@
 "use client";
 
 import { useState } from "react";
+
+const navItems = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Education", href: "/education" },
+  { label: "Skills", href: "/skills" },
+  { label: "Projects", href: "/projects" },
+  { label: "Research", href: "/research" },
+  { label: "Achievements", href: "/achievements" },
+  { label: "Leadership", href: "/leadership" },
+  { label: "Media", href: "/media" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Contact", href: "/contact" },
+];
 import Link from "next/link";
 import { events } from "../data/events";
 
@@ -25,11 +39,8 @@ export default function EventsPage() {
           <span className="text-xs font-extrabold tracking-[2px]">SUSHANT YADAV</span>
         </Link>
 
-        <nav className="flex flex-wrap gap-x-6 gap-y-3 text-xs text-white/60">
-          <Link href="/" className="hover:text-white">Home</Link>
-          <Link href="/achievements" className="hover:text-white">Achievements</Link>
-          <Link href="/events" className="text-[#ed3038]">Events</Link>
-          <Link href="/media" className="hover:text-white">Media</Link>
+        <nav className="flex flex-wrap gap-x-5 gap-y-3 text-[10px] font-semibold text-white/55">
+          {navItems.map((item) => <Link key={item.href} href={item.href} className={item.href === "/events" ? "text-[#ed3038]" : "hover:text-white"}>{item.label}</Link>)}
         </nav>
 
         <Link href="/media" className="border border-white/20 px-5 py-3 text-[10px] font-bold tracking-wider hover:border-[#ed3038]">

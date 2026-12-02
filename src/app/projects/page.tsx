@@ -3,11 +3,13 @@ import Link from "next/link";
 const navItems = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
+  { label: "Education", href: "/education" },
+  { label: "Skills", href: "/skills" },
   { label: "Projects", href: "/projects" },
-  { label: "Research & Publications", href: "/research" },
-  { label: "Achievements & Awards", href: "/achievements" },
+  { label: "Research", href: "/research" },
+  { label: "Achievements", href: "/achievements" },
   { label: "Leadership", href: "/leadership" },
-  { label: "Media Features", href: "/media" },
+  { label: "Media", href: "/media" },
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },
 ];

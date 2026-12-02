@@ -5,11 +5,13 @@ import Link from "next/link";
 const navItems = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
+  { label: "Education", href: "/education" },
+  { label: "Skills", href: "/skills" },
   { label: "Projects", href: "/projects" },
-  { label: "Research & Publications", href: "/research" },
-  { label: "Achievements & Awards", href: "/achievements" },
+  { label: "Research", href: "/research" },
+  { label: "Achievements", href: "/achievements" },
   { label: "Leadership", href: "/leadership" },
-  { label: "Media Features", href: "/media" },
+  { label: "Media", href: "/media" },
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },
 ];
@@ -127,7 +129,15 @@ export default function Home() {
             <Link href="/about" className="button button-secondary">
               MORE ABOUT ME <span>＋</span>
             </Link>
-          </div>
+          
+          <a
+            href="/resume/Sushant_yadav_RESUME.pdf"
+            download="Sushant_Yadav_Resume.pdf"
+            className="button button-secondary"
+          >
+            DOWNLOAD RESUME <span>↓</span>
+          </a>
+</div>
 
           <div className="hero-meta">
             <span>BASED IN INDIA</span>
@@ -136,29 +146,38 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Original monogram artwork — no stock portrait */}
-        <div className="hero-art" aria-label="Sushant Yadav monogram artwork">
-          <div className="art-topline">
-            <span>PERSONAL PORTFOLIO</span>
-            <span>2026 — PRESENT</span>
-          </div>
-
-          <div className="art-grid">
-            <span className="art-cross cross-one">+</span>
-            <span className="art-cross cross-two">+</span>
-
-            <div className="monogram">
-              <span className="mono-s">S</span>
-              <span className="mono-y">Y</span>
+        {/* Personal photo-led hero artwork */}
+        <div className="hero-photo-stage hero-auto-slider" aria-label="Photo slideshow of Sushant Yadav">
+          <div className="hero-slider-track">
+            <div className="hero-slide">
+              <img src="/images/home-page/home-portrait.jpeg" alt="Sushant Yadav — professional portrait" />
+              <div className="hero-slide-caption">
+                <span>THE PERSON BEHIND THE WORK</span>
+                <strong>SUSHANT YADAV</strong>
+              </div>
+              <span className="hero-slide-tag">01 / 03 · INTRODUCTION</span>
             </div>
-
-            <span className="art-index">01 / 08</span>
-            <span className="art-side-label">BUILDING WHAT&apos;S NEXT</span>
+            <div className="hero-slide">
+              <img src="/images/home-page/home-leadership.jpeg" alt="Sushant Yadav speaking at a leadership event" />
+              <div className="hero-slide-caption">
+                <span>LEADERSHIP · PUBLIC SPEAKING</span>
+                <strong>LEAD WITH PURPOSE.</strong>
+              </div>
+              <span className="hero-slide-tag">02 / 03 · LEADERSHIP</span>
+            </div>
+            <div className="hero-slide">
+              <img src="/images/home-page/home-event.jpeg" alt="Sushant Yadav at an event" />
+              <div className="hero-slide-caption">
+                <span>EVENTS · COMMUNITY · INNOVATION</span>
+                <strong>TURN IDEAS INTO ACTION.</strong>
+              </div>
+              <span className="hero-slide-tag">03 / 03 · IMPACT</span>
+            </div>
           </div>
-
-          <div className="art-bottomline">
-            <span>CURIOUS BY NATURE.</span>
-            <span>DRIVEN BY PURPOSE.</span>
+          <div className="hero-slider-bottom">
+            <span>A FEW MOMENTS FROM MY JOURNEY</span>
+            <div className="hero-slider-progress"><i /></div>
+            <span>AUTO SLIDESHOW&nbsp; ↗</span>
           </div>
         </div>
 

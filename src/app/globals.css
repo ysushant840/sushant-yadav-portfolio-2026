@@ -3339,3 +3339,116 @@ button:focus-visible {
   }
 }
 
+
+
+/* ===== GLOBAL RESPONSIVE SAFETY LAYER ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  max-width: 100%;
+  scroll-padding-top: 80px;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  min-width: 320px;
+  overflow-x: clip;
+}
+
+main,
+section,
+header,
+footer,
+nav,
+article,
+aside {
+  min-width: 0;
+  max-width: 100%;
+}
+
+img,
+video,
+iframe,
+svg,
+canvas {
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+  max-width: 100%;
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+a,
+span {
+  overflow-wrap: break-word;
+}
+
+.grid > *,
+[class*="grid-cols"] > *,
+.flex > *,
+[class*="flex"] > * {
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 64px;
+  }
+
+  body {
+    min-width: 320px;
+  }
+
+  main {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  input,
+  textarea,
+  select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  button {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  h1 {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  body {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* ===== END RESPONSIVE SAFETY LAYER ===== */
